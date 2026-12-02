@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça Gramado: sua história, cultura, natureza e experiências na Serra Gaúcha.">
+  <title>Gramado — Guia da Serra Gaúcha</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Gramado, página inicial">Gramado<span> • Serra Gaúcha</span></a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a aria-current="page" href="index.html">Início</a>
+      <a href="pages/atrações.html">Atrações</a>
+      <a href="pages/hotéis.html">Hospedagem</a>
+      <a href="pages/mapa.html">Mapa</a>
+      <button class="nav-button" type="button" data-open-question>Tirar Dúvidas</button>
+    </nav>
+  </header>
+  <section class="accessibility" aria-label="Ferramentas de acessibilidade">
+    <span class="accessibility-label">Acessibilidade</span>
+    <button type="button" data-action="increase" aria-label="Aumentar o tamanho do texto">A+</button>
+    <button type="button" data-action="decrease" aria-label="Diminuir o tamanho do texto">A−</button>
+    <button type="button" data-action="contrast" aria-pressed="false">Alto contraste</button>
+    <button type="button" data-action="read">Ler página</button>
+    <button type="button" data-action="stop">Parar voz</button>
+    <span class="sr-only" aria-live="polite" data-status></span>
+  </section>
+
+  <main id="conteudo">
+    <section class="hero hero-home">
+      <div class="hero-content">
+        <p class="eyebrow">Um destino para todas as estações</p>
+        <h1>Gramado: descubra o encanto da Serra Gaúcha</h1>
+        <p>Natureza, cultura, arquitetura e hospitalidade em uma cidade que acolhe visitantes o ano inteiro.</p>
+        <a class="button button-light" href="pages/atrações.html">Explore as atrações</a>
+      </div>
+    </section>
+
+    <section class="content-section intro-grid">
+      <div>
+        <p class="eyebrow">Bem-vindo a Gramado</p>
+        <h2>Uma cidade feita de encontros</h2>
+        <p>Localizada na Região das Hortênsias, na Serra Gaúcha, Gramado combina paisagens verdes, clima de montanha e uma agenda cultural movimentada. Caminhar pelo centro, conhecer parques e provar a gastronomia local são alguns dos jeitos de aproveitar a cidade.</p>
+        <p>Este guia apresenta um pouco da história de Gramado e reúne sugestões para planejar uma visita com informação e tranquilidade.</p>
+      </div>
+      <figure class="image-card">
+        <img src="assets/images/cidade.jpg" alt="Vista de uma área urbana de Gramado cercada por vegetação">
+        <figcaption>Uma paisagem urbana entre as montanhas da Serra Gaúcha.</figcaption>
+      </figure>
+    </section>
+
+    <section class="history-section">
+      <div class="content-section">
+        <p class="eyebrow">Memória e identidade</p>
+        <h2>Um pouco da história</h2>
+        <p>Antes da chegada dos colonizadores europeus, a região era habitada por povos indígenas. A partir do século XIX, famílias de diferentes origens passaram a ocupar a área, contribuindo para a formação cultural e econômica do município.</p>
+        <p>O nome Gramado é associado ao campo gramado que servia de ponto de descanso para viajantes e tropeiros. A localidade cresceu com a agricultura, o comércio e, mais tarde, com o turismo. Em 1954, Gramado tornou-se município independente.</p>
+        <p>Hoje, tradições locais convivem com eventos, parques e iniciativas culturais que fazem da cidade um dos destinos turísticos mais conhecidos do Rio Grande do Sul.</p>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Planeje sua visita</p>
+          <h2>Por onde começar?</h2>
+        </div>
+      </div>
+      <div class="feature-grid">
+        <a class="feature-card" href="pages/atrações.html">
+          <span class="feature-number">01</span>
+          <h3>Atrações</h3>
+          <p>Parques, passeios e lugares para conhecer.</p>
+          <span class="text-link">Ver atrações <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="feature-card" href="pages/hotéis.html">
+          <span class="feature-number">02</span>
+          <h3>Hospedagem</h3>
+          <p>Encontre opções para organizar sua estadia.</p>
+          <span class="text-link">Ver hospedagem <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="feature-card" href="pages/mapa.html">
+          <span class="feature-number">03</span>
+          <h3>Mapa</h3>
+          <p>Localize Gramado e planeje seus deslocamentos.</p>
+          <span class="text-link">Abrir mapa <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="question-dialog" aria-labelledby="question-title" data-question-dialog>
+    <div class="dialog-heading">
+      <div>
+        <p class="eyebrow">Estamos aqui para ajudar</p>
+        <h2 id="question-title">Tirar dúvidas</h2>
+      </div>
+      <button class="dialog-close" type="button" aria-label="Fechar formulário" data-close-question>×</button>
+    </div>
+    <form class="question-form" data-question-form>
+      <label for="question-topic">Qual é a sua dúvida?</label>
+      <select id="question-topic" name="topic" required>
+        <option value="">Selecione um assunto</option>
+        <option value="atracoes">Atrações e passeios</option>
+        <option value="hospedagem">Hospedagem</option>
+        <option value="localizacao">Localização e transporte</option>
+        <option value="historia">História e informações sobre Gramado</option>
+        <option value="outro">Outro assunto</option>
+      </select>
+
+      <label for="question-details">Conte mais detalhes</label>
+      <textarea id="question-details" name="details" rows="5" minlength="10" maxlength="1000" placeholder="Escreva sua dúvida (mínimo de 10 caracteres)." required></textarea>
+      <p class="form-hint">O texto deve ter entre 10 e 1.000 caracteres.</p>
+      <button class="button" type="submit">Enviar dúvida</button>
+    </form>
+    <div class="question-success" data-question-success role="status" hidden>
+      <p class="success-icon" aria-hidden="true">✓</p>
+      <h3 tabindex="-1">Dúvida enviada!</h3>
+      <p>Obrigado pela mensagem. Sua dúvida foi registrada nesta demonstração.</p>
+      <button class="button" type="button" data-new-question>Enviar outra dúvida</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>Guia de Gramado — projeto educativo de apresentação turística.</p>
+    <a href="https://www.gramado.rs.gov.br/" target="_blank" rel="noopener noreferrer">Site oficial da Prefeitura de Gramado</a>
+  </footer>
+</body>
+</html>
