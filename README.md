@@ -52,15 +52,7 @@ All pages have a common menu and accessibility tools: increase/decrease text siz
 
 ## Publishing and Domain
 
-The project can be published for free on GitHub Pages, Netlify, or Vercel. For GitHub Pages, upload the files to a repository and enable publishing the correct branch/folder in the repository settings.
-
-**Public URL:** not yet published. Fill in this field after deploying: `https://<username>.github.io/<repository>/`.
-
-**Domain Simulation:** for the purposes of this activity, you can check the availability of `guiadegramado.com.br` at an authorized registrar. The query is only a simulation; a domain has not been contracted or paid for.
-
-## Testing
-
-The test plan and verification status are in [`docs/relatorio-testes.md`](docs/relatorio-testes.md). External tools and publishing must be performed by the student after hosting the website.
+**Public URL:** https://diogo-vieira-da-silva.github.io/Gramado/index.html
 
 ------------------------------------------------------------------------------------------------------TRADUÇÃO------------------------------------------------------------------
 
@@ -115,15 +107,7 @@ Todas as páginas possuem menu comum e ferramentas de acessibilidade: aumentar/d
 
 ## Publicação e domínio
 
-O projeto pode ser publicado gratuitamente no GitHub Pages, Netlify ou Vercel. Para o GitHub Pages, envie os arquivos para um repositório e habilite a publicação da branch/pasta correta nas configurações do repositório.
-
-**URL pública:** ainda não publicada. Preencha este campo após fazer o deploy: `https://<usuario>.github.io/<repositorio>/`.
-
-**Simulação de domínio:** para fins da atividade, pode-se pesquisar a disponibilidade de `guiadegramado.com.br` em um registrador autorizado. A consulta é apenas uma simulação; não foi contratado nem pago um domínio.
-
-## Testes
-
-O plano de testes e o estado das verificações estão em [`docs/relatorio-testes.md`](docs/relatorio-testes.md). Ferramentas externas e publicação devem ser executadas pelo estudante após hospedar o site.
+**URL pública:**  https://diogo-vieira-da-silva.github.io/Gramado/index.html
 
 -------------------------------------------------------------------------TRADUCCÍON---------------------------------------------------------------------------------------------
 
@@ -187,12 +171,5 @@ Todas las páginas comparten un menú común y herramientas de accesibilidad: au
 
 ## Publicación y Dominio
 
-El proyecto se puede publicar gratuitamente en GitHub Pages, Netlify o Vercel. Para GitHub Pages, suba los archivos a un repositorio y habilite la publicación de la rama/carpeta correcta en la configuración del repositorio.
+**URL pública:** https://diogo-vieira-da-silva.github.io/Gramado/index.html
 
-**URL pública:** Aún no publicada. Complete este campo después de la implementación: `https://<nombre de usuario>.github.io/<repositorio>/`.
-
-**Simulación de dominio:** Para esta actividad, puede verificar la disponibilidad de `guiadegramado.com.br` en un registrador autorizado. La consulta es solo una simulación; no se ha contratado ni pagado ningún dominio.
-
-## Pruebas
-
-El plan de pruebas y el estado de verificación se encuentran en [`docs/relatorio-testes.md`](docs/relatorio-testes.md). El estudiante deberá utilizar herramientas externas y realizar la publicación después de alojar el sitio web.
